@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+.env
+build/
+dist/
+*.npy
+*.npz
+*.edf
+*.bdf
+*.zip
+*.safetensors
+!OmniEEG-0.1/weights/model.safetensors
+!OmniEEG-0.1/weights/brain_atlas_forward.safetensors

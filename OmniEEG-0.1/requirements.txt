@@ -1,0 +1,5 @@
+# Official core dependencies from pyproject.toml. Choose a PyTorch build suitable for your server.
+torch>=2.1
+numpy>=1.24
+safetensors>=0.4
+huggingface_hub>=0.23

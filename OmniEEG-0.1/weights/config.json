@@ -1,0 +1,21 @@
+{
+  "model_type": "omnieeg",
+  "architecture": "OmniEEG",
+  "version": "0.1",
+  "sfreq": 200.0,
+  "patch_size": 100,
+  "patch_seconds": 0.5,
+  "d_model": 1024,
+  "n_heads": 16,
+  "depth": 22,
+  "mlp_ratio": 4.0,
+  "dropout": 0.1,
+  "atlas_name": "Brain_Atlas",
+  "n_rois": 166,
+  "spatial_encoder_mode": "fusion",
+  "noise_ratio": 0.0025,
+  "fusion_residual_scale": 0.1,
+  "default_layer_idx": 21,
+  "clamp_std": 15.0,
+  "coord_frame": "brain_atlas_mri_m"
+}
